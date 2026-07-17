@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://nchss.sharepoint.com/sites/HHSd/SitePages/MY-Page.aspx",
+      "customActions": {
+        "cd2ec3f2-6cde-45a9-96f6-a0cadc0715aa": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "CompanyName": "Contoso Ltd.",
+            "footerText":"@ 2026 Contoso Ltd. All rights resereved",
+            "logoUrl":""
+          }
+        }
+      }
+    },
+    "applicationCustomizer": {
+      "pageUrl": "https://nchss.sharepoint.com/sites/HHSd/SitePages/MY-Page.aspx",
+      "customActions": {
+        "cd2ec3f2-6cde-45a9-96f6-a0cadc0715aa": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+           "CompanyName": "Contoso Ltd.",
+            "footerText":"@ 2026 Contoso Ltd. All rights resereved",
+            "logoUrl":""
+          }
+        }
+      }
+    }
+  }
+}
